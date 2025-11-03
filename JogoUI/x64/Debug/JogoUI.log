@@ -1,0 +1,6 @@
+﻿  JogoUI.c
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\JogoUI\JogoUI.c(185,52): warning C4474: 'wprintf' : too many arguments passed for format string
+      C:\Users\ruipe\Desktop\TPSO2\TPSO2\JogoUI\JogoUI.c(185,52):
+      placeholders and their parameters expect 0 variadic arguments, but 1 were provided
+  
+  JogoUI.vcxproj -> C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\x64\Debug\JogoUI.exe

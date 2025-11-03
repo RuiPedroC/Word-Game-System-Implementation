@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ruipe\\Desktop\\TPSO2\\TPSO2\\Arbitro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3FC1A808-C44B-44A0-BC49-4BE53537326F}|TP.vcxproj|C:\\Users\\ruipe\\Desktop\\TPSO2\\TPSO2\\Arbitro\\arbitro.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{3FC1A808-C44B-44A0-BC49-4BE53537326F}|TP.vcxproj|solutionrelative:arbitro.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ruipe\\Desktop\\TPSO2\\bot\\bot.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "bot.c",
+              "DocumentMoniker": "C:\\Users\\ruipe\\Desktop\\TPSO2\\bot\\bot.c",
+              "RelativeDocumentMoniker": "..\\..\\bot\\bot.c",
+              "ToolTip": "C:\\Users\\ruipe\\Desktop\\TPSO2\\bot\\bot.c",
+              "RelativeToolTip": "..\\..\\bot\\bot.c",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-05-28T17:31:40.945Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "arbitro.c",
+              "DocumentMoniker": "C:\\Users\\ruipe\\Desktop\\TPSO2\\TPSO2\\Arbitro\\arbitro.c",
+              "RelativeDocumentMoniker": "arbitro.c",
+              "ToolTip": "C:\\Users\\ruipe\\Desktop\\TPSO2\\TPSO2\\Arbitro\\arbitro.c",
+              "RelativeToolTip": "arbitro.c",
+              "ViewState": "AgIAAFYBAAAAAAAAAAAAAGIBAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000423|",
+              "WhenOpened": "2025-05-28T17:20:23.514Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

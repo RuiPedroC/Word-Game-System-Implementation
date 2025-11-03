@@ -1,0 +1,23 @@
+﻿  arbitro.c
+  Comandos.c
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\arbitro.c(47,11): warning C4101: 'buf': unreferenced local variable
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\arbitro.c(48,11): warning C4101: 'n': unreferenced local variable
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\arbitro.c(326,17): warning C4101: 'tempo': unreferenced local variable
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\arbitro.c(416,16): warning C4133: 'function': incompatible types - from 'unsigned short [13]' to 'const char *'
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\arbitro.c(469,18): warning C4047: 'function': 'TCHAR **' differs in levels of indirection from 'palavras *(*)[3]'
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\arbitro.c(469,18): warning C4024: 'palavrasPede': different types for formal and actual parameter 1
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\arbitro.c(470,21): warning C4047: 'function': 'palavras **' differs in levels of indirection from 'palavras *(*)[3]'
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\arbitro.c(470,21): warning C4024: 'guardarpalavras': different types for formal and actual parameter 1
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\Comandos.c(87,2): warning C4098: 'atualizar_shared_mem': 'void' function returning a value
+  letras.c
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\letras.c(5,28): warning C4028: formal parameter 1 different from declaration
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\letras.c(90,35): warning C4028: formal parameter 1 different from declaration
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\letras.c(90,6): warning C4029: declared formal parameter list different from definition
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\letras.c(99,29): warning C4028: formal parameter 1 different from declaration
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\letras.c(143,12): warning C4267: 'return': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\letras.c(146,23): warning C4267: 'initializing': conversion from 'size_t' to 'int', possible loss of data
+  Reg.c
+  Generating Code...
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\Comandos.c(34,1): warning C4715: 'UserComand': not all control paths return a value
+C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\arbitro.c(99,1): warning C4716: 'CONECTOU': must return a value
+  TP.vcxproj -> C:\Users\ruipe\Desktop\TPSO2\TPSO2\Arbitro\x64\Debug\Arbitro.exe
